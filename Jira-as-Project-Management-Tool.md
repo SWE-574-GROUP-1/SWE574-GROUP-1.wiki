@@ -1,5 +1,4 @@
-# Jira as Project Management Tool
-Besides Github as version control platform, the project management tools are investigated in order to assign the tasks between the group members and track the project development smoothly. Jira is chosen as a project management tool for this project. Some of members group utilizes Jira in their professional work life and they have stated their good impressions and experiences.
+Besides Github as version control platform in this project, the project management tools are investigated in order to assign the tasks between the group members and track the project development smoothly. Jira is chosen as a project management tool for this project. Some of members group utilizes Jira in their professional work life and they have stated their good impressions and experiences.
 
 Jira is a popular issue and project tracking software developed by Atlassian. It is widely used by software development teams to plan, track, and manage their projects. Jira helps teams organize tasks, assign work, and track progress throughout the development cycle.
 
