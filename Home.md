@@ -1,12 +1,21 @@
-Welcome to the SWE574-GROUP-1 wiki!
+`Welcome to the SWE574-GROUP-1 wiki!`
 
-Group Members:
+**Group Members:**
+
 
 Ali Kenan Yağmur
+
 Dağlar Berk Erdem
+
 Damla Alkan 
+
 Eren Ohtaroğlu 
+
 Ertan Kaya 
+
 Gencay Polat 
+
 Hüseyin Aydın
+
 Kaan Can Şengül
+
