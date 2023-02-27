@@ -17,5 +17,5 @@ Gencay Polat
 
 Hüseyin Aydın
 
-Kaan Can Şengül
+Şengün Kaan Can
 
