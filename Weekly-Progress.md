@@ -11,6 +11,7 @@ TOTAL | 3 | 3 |  
 
 Type | Estimated Time (hr) | Real Time (hr) | Task
 -- | -- | -- | --
-Type1 | x hour | y hour | Task1
-TOTAL | x | x |  
+Documentation | 12 hour | 18 hour | Prepare user stories, mock-ups, requirements
+Meeting | 1 | 2 | Base project selection, requirements detail reading, task assignment
+TOTAL | 13 | 19 |  
 
