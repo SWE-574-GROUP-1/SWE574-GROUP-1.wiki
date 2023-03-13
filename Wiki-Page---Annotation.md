@@ -41,6 +41,7 @@ Resource has 2 types. Web Resource and External Web Resource. WR can be differen
 Each resource has properties. Like objects in object oriented programming. And each property has its data type. It can be string or integer, or any other data type.
 
 EXAMPLE: Basic Annotation Model
+```json
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "http://example.org/anno1",
@@ -48,7 +49,7 @@ EXAMPLE: Basic Annotation Model
   "body": "http://example.org/post1",
   "target": "http://example.com/page1"
 }
-
+```
 Taken from: https://www.w3.org/TR/annotation-model/#:~:text=An%20Annotation%20is%20a%20rooted,have%201%20or%20more%20Targets.
 
 During implementation, one needs a data model. This model is outlined with terms, Id, format, language, proccesingLanguague, textDirection, ltr, rtl, and auto. 
