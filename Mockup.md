@@ -8,11 +8,13 @@
 
 ![Spaces - Space Owner](https://user-images.githubusercontent.com/28626390/224646217-6041c67b-0e9e-4325-bf06-f94f284d9317.png)
 
-![Duplicate post](https://user-images.githubusercontent.com/28626390/224646118-7e851f38-fc77-4613-8923-2c5951d2c133.png)
-
 **Create a Post**
 
 ![Create a post](https://user-images.githubusercontent.com/28626390/224646209-a4d5334f-dcfe-408c-8888-47936bad587e.png)
+
+**Duplicate Post**
+
+![Duplicate post](https://user-images.githubusercontent.com/28626390/224646118-7e851f38-fc77-4613-8923-2c5951d2c133.png)
 
 **Badges Left Page **
 
