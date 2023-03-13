@@ -1,18 +1,47 @@
 # Mockup Design
 
-![Annotation and Recommendation](https://user-images.githubusercontent.com/28626390/223168327-f2338fe3-9957-40d8-b894-89cb15a364fd.png)
+**Spaces User**
 
-![Badges copy](https://user-images.githubusercontent.com/28626390/223168348-42e2e58b-1360-41e9-9872-d2fa587f83db.png)
+![Spaces - User](https://user-images.githubusercontent.com/28626390/224646226-42832353-63d8-45c8-b1a4-820f1fadd92c.png)
 
-![Create a post](https://user-images.githubusercontent.com/28626390/223168355-fbc8b423-59db-4fc9-acec-841875a9d516.png)
+**Spaces Owner**
 
-![Duplicate post](https://user-images.githubusercontent.com/28626390/223168363-0c76dd4a-05bc-4ec8-bfe4-29adab05aef2.png)
+![Spaces - Space Owner](https://user-images.githubusercontent.com/28626390/224646217-6041c67b-0e9e-4325-bf06-f94f284d9317.png)
 
-![Badges](https://user-images.githubusercontent.com/28626390/223168367-67f1a014-172d-45f0-9874-3a86dddbd739.png)
+![Duplicate post](https://user-images.githubusercontent.com/28626390/224646118-7e851f38-fc77-4613-8923-2c5951d2c133.png)
 
-![Spaces - Space Owner](https://user-images.githubusercontent.com/28626390/223168371-b7618ac2-ef2f-4b13-94d4-2da9b47a129c.png)
+**Create a Post**
 
-![Spaces - User](https://user-images.githubusercontent.com/28626390/223168376-c313710f-d9a1-4e81-b600-7680cceb5455.png)
+![Create a post](https://user-images.githubusercontent.com/28626390/224646209-a4d5334f-dcfe-408c-8888-47936bad587e.png)
+
+**Badges Left Page **
+
+![Badges](https://user-images.githubusercontent.com/28626390/224646203-803cbecf-6da3-48ae-be04-c79a37d71c04.png)
+
+**Badges Page**
+
+![Badges copy](https://user-images.githubusercontent.com/28626390/224646194-e156b9d2-d392-40dd-8dfc-5c23517c40ce.png)
+
+**Annotation **
+
+![Annotation-1](https://user-images.githubusercontent.com/28626390/224646140-4135d0b7-785c-42ae-938a-4c434f604430.png)
+
+![Annotation-2](https://user-images.githubusercontent.com/28626390/224646153-506fa0af-a3ec-4353-9d7d-eb005f3dd960.png)
+
+![Annotation-3](https://user-images.githubusercontent.com/28626390/224646170-814c6e50-e78d-465f-a23d-f7f0bdfd5fe6.png)
+
+![Annotation-4](https://user-images.githubusercontent.com/28626390/224646179-90b18929-1057-48ae-b2d2-08e5b5b3f9b4.png)
+
+**Recommendation**
+
+![Annotation and Recommendation](https://user-images.githubusercontent.com/28626390/224646130-a21d9056-2f60-4bfe-853d-3bbe6f103126.png)
+
+
+
+
+
+
+
 
 # User Requirements
 
