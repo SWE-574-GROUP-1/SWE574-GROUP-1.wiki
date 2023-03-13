@@ -30,3 +30,12 @@ Meeting | 2 | 3 | Task Management and Fixing Issues
 Design | 2 | 3 | Finalize Mockup Design and Software Architecture
 TOTAL | 8 | 12 |  
 
+
+**Week 4 - 13.03.2023**
+
+Type | Estimated Time (hr) | Real Time (hr) | Task
+-- | -- | -- | --
+Documentation | 2 hour | 3 hour | Wiki Page
+
+TOTAL | 2 | 3 |  
+
