@@ -2,6 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/28626390/224634300-b7b955a5-99fd-4580-8ffc-953cdee180c1.png)
 
+# Weekly Progress
 
 **Week 1 - 20.02.2023**
 
