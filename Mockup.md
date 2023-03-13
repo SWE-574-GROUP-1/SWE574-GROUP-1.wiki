@@ -45,7 +45,7 @@
 
 
 
-# User Requirements/Stories
+# User Requirements & Stories
 
 **POSTS**
 
