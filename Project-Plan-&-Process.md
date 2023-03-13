@@ -36,6 +36,5 @@ TOTAL | 8 | 12 |  
 Type | Estimated Time (hr) | Real Time (hr) | Task
 -- | -- | -- | --
 Documentation | 2 hour | 3 hour | Wiki Page
-
 TOTAL | 2 | 3 |  
 
